@@ -6,7 +6,7 @@ Implementasi desain jaringan perusahaan multi-departemen menggunakan Cisco Packe
 
 ## Diagram Topologi
 
-![Diagram Topologi](images/topology.png)
+![Diagram Topologi](Gambar/topology.png)
 
 ### Gambaran Arsitektur Jaringan
 * **Core / Distribution (`SW-Layer3-Core`):** Multilayer Switch `3650-24PS` yang menangani *inter-VLAN routing* via SVI, layanan *DHCP server* untuk seluruh segmen, *security baseline* (SSH, enkripsi password, pengamanan console/VTY, dan *shutdown* port tidak terpakai), serta akses manajemen aman.
