@@ -113,20 +113,3 @@ line vty 0 4
  transport input ssh
  exit
 
-## Verifikasi & Pengujian
-
-* **Status Interface & SVI (`show ip int brief`):** Memastikan `Vlan10` (`192.168.10.1`), `Vlan20` (`192.168.10.65`), dan `Vlan30` (`192.168.10.97`) berstatus `up/up`, port aktif `Gig1/0/1–4` berstatus `up/up`, dan port tidak terpakai `Gig1/0/5–24` berstatus `administratively down`.
-
-![Show IP Interface Brief](Images/ip-interface-brief.png)
-
-* **Status VLAN (`show vlan brief`):** Memastikan `VLAN 10` (`ADMIN`), `VLAN 20` (`STAFF`), dan `VLAN 30` (`GUEST`) aktif dengan `Gig1/0/1` teralokasi pada `VLAN 10`.
-
-![Show VLAN Brief](Images/vlan-brief.png)
-
-* **DHCP Lease (`ipconfig /release` & `ipconfig /renew`):** Klien mendapatkan IP dinamis sesuai *pool* VLSM, *subnet mask*, *default gateway* SVI, dan *DNS server* (`8.8.8.8`).
-
-![DHCP Check](Images/dhcp-check.png)
-
-* **Konektivitas Antar-Segmen (`ping`):** Pengujian *ping* lintas subnet berhasil setelah proses ARP awal selesai (0% *packet loss* pada pengujian berikutnya).
-
-![Ping Test](Images/ping-test.png)
